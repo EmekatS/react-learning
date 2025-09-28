@@ -41,15 +41,16 @@ const Weather = () => {
     }, [city]);
     
     localStorage.setItem("city", city);
-    
+
     if(loading){
         return <Loader />
     }
     if(error){
-        return 
+        return (
         <div className='w-full bg-neutral-200 h-screen flex justify-center items-center'>
             <h1 className='font-semibold text-2xl' style={{ color: color }}>Failed to fetch weather</h1>
         </div>
+        )
     }
 
 

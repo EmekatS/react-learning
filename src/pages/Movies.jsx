@@ -37,11 +37,11 @@ const Movies = () => {
             }
         }
 
-        // fetchMovies();
+        fetchMovies();
     }, [genre, page]);
 
     if(error){
-        return 
+        return(
             <div>
                 <Nav />
                 <div className='flex justify-center items-center h-full w-full'>
@@ -49,6 +49,7 @@ const Movies = () => {
                     <p>Error {error.message}</p>
                 </div>
             </div>
+        )
     }
     if(loading){
         return <Loader />
